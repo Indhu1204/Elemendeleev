@@ -1,0 +1,119 @@
+name,symbol,atomicNumber,block,period,group,isMetal,isSolidAtRoomTemp,isNaturallyOccurring,isRadioactive,discoveredBefore1900,isMagnetic,usedInElectronics,usedInMedicine,isNobleGas,isHalogen,isAlkaliMetal,usedInConstruction,funFact
+Hydrogen,H,1,s,1,1,false,false,true,false,true,false,false,false,false,false,false,false,Most abundant element in the universe.
+Helium,He,2,s,1,18,false,false,true,false,true,false,false,false,true,false,false,false,Used in balloons and welding.
+Lithium,Li,3,s,2,1,true,true,true,false,true,false,true,true,false,false,true,false,Used in batteries.
+Beryllium,Be,4,s,2,2,true,true,true,false,true,false,true,false,false,false,false,false,Used in aerospace.
+Boron,B,5,p,2,13,false,true,true,false,true,false,true,false,false,false,false,false,Used in detergents.
+Carbon,C,6,p,2,14,false,true,true,false,true,false,false,false,false,false,false,false,Basis of life.
+Nitrogen,N,7,p,2,15,false,false,true,false,true,false,false,false,false,false,false,false,Makes up 78% of air.
+Oxygen,O,8,p,2,16,false,false,true,false,true,false,false,false,false,false,false,false,Essential for breathing.
+Fluorine,F,9,p,2,17,false,false,true,false,true,false,false,false,false,true,false,false,Used in toothpaste.
+Neon,Ne,10,p,2,18,false,false,true,false,true,false,false,false,true,false,false,false,Used in neon signs.
+Sodium,Na,11,s,3,1,true,true,true,false,true,false,false,false,false,false,true,false,Essential for life.
+Magnesium,Mg,12,s,3,2,true,true,true,false,true,false,false,false,false,false,false,false,Lightweight metal.
+Aluminium,Al,13,p,3,13,true,true,true,false,true,false,true,false,false,false,false,true,Most abundant metal in Earth's crust.
+Silicon,Si,14,p,3,14,false,true,true,false,true,false,true,false,false,false,false,false,Used in computer chips.
+Phosphorus,P,15,p,3,15,false,true,true,false,true,false,false,false,false,false,false,false,Essential for DNA.
+Sulfur,S,16,p,3,16,false,true,true,false,true,false,false,false,false,false,false,false,Smells like rotten eggs.
+Chlorine,Cl,17,p,3,17,false,false,true,false,true,false,false,false,false,true,false,false,Used to purify water.
+Argon,Ar,18,p,3,18,false,false,true,false,true,false,false,false,true,false,false,false,Inert gas.
+Potassium,K,19,s,4,1,true,true,true,false,true,false,false,false,false,false,true,false,Important for plants.
+Calcium,Ca,20,s,4,2,true,true,true,false,true,false,false,false,false,false,false,false,Essential for bones.
+Scandium,Sc,21,d,4,3,true,true,true,false,true,false,false,false,false,false,false,false,Used in aerospace.
+Titanium,Ti,22,d,4,4,true,true,true,false,true,false,true,false,false,false,false,false,Strong and lightweight.
+Vanadium,V,23,d,4,5,true,true,true,false,true,false,false,false,false,false,false,false,Used in steel alloys.
+Chromium,Cr,24,d,4,6,true,true,true,false,true,false,false,false,false,false,false,false,Gives stainless steel its shine.
+Manganese,Mn,25,d,4,7,true,true,true,false,true,false,false,false,false,false,false,false,Used in steel production.
+Iron,Fe,26,d,4,8,true,true,true,false,true,true,true,false,false,false,false,true,Most common metal.
+Cobalt,Co,27,d,4,9,true,true,true,false,true,true,true,false,false,false,false,false,Used in magnets.
+Nickel,Ni,28,d,4,10,true,true,true,false,true,false,true,false,false,false,false,false,Used in coins.
+Copper,Cu,29,d,4,11,true,true,true,false,true,false,true,false,false,false,false,true,Good conductor.
+Zinc,Zn,30,d,4,12,true,true,true,false,true,false,false,false,false,false,false,false,Used in batteries.
+Gallium,Ga,31,p,4,13,true,true,true,false,true,false,true,false,false,false,false,false,Melts in your hand.
+Germanium,Ge,32,p,4,14,false,true,true,false,true,false,true,false,false,false,false,false,Used in semiconductors.
+Arsenic,As,33,p,4,15,false,true,true,false,true,false,false,false,false,false,false,false,Toxic but used in medicine.
+Selenium,Se,34,p,4,16,false,true,true,false,true,false,false,false,false,false,false,false,Used in photocopiers.
+Bromine,Br,35,p,4,17,false,false,true,false,true,false,false,false,false,true,false,false,Only non-metallic liquid at room temperature.
+Krypton,Kr,36,p,4,18,false,false,true,false,true,false,false,false,true,false,false,false,Used in lasers.
+Rubidium,Rb,37,s,5,1,true,true,true,false,true,false,false,false,false,false,true,false,Used in atomic clocks.
+Strontium,Sr,38,s,5,2,true,true,true,false,true,false,false,false,false,false,false,false,Used in fireworks.
+Yttrium,Y,39,d,5,3,true,true,true,false,true,false,false,false,false,false,false,false,Used in LEDs.
+Zirconium,Zr,40,d,5,4,true,true,true,false,true,false,false,false,false,false,false,false,Used in nuclear reactors.
+Niobium,Nb,41,d,5,5,true,true,true,false,true,false,false,false,false,false,false,false,Used in superconductors.
+Molybdenum,Mo,42,d,5,6,true,true,true,false,true,false,false,false,false,false,false,false,Used in steel alloys.
+Technetium,Tc,43,d,5,7,true,true,false,true,false,false,false,false,false,false,false,false,First artificially produced element.
+Ruthenium,Ru,44,d,5,8,true,true,true,false,true,false,false,false,false,false,false,false,Used in electronics.
+Rhodium,Rh,45,d,5,9,true,true,true,false,true,false,true,false,false,false,false,false,Used in catalytic converters.
+Palladium,Pd,46,d,5,10,true,true,true,false,true,false,true,false,false,false,false,false,Used in jewelry.
+Silver,Ag,47,d,5,11,true,true,true,false,true,false,true,false,false,false,false,false,Precious metal.
+Cadmium,Cd,48,d,5,12,true,true,true,false,true,false,false,false,false,false,false,false,Used in batteries.
+Indium,In,49,p,5,13,true,true,true,false,true,false,true,false,false,false,false,false,Used in LCD screens.
+Tin,Sn,50,p,5,14,true,true,true,false,true,false,true,false,false,false,false,false,Used to coat cans.
+Antimony,Sb,51,p,5,15,false,true,true,false,true,false,false,false,false,false,false,false,Used in flame retardants.
+Tellurium,Te,52,p,5,16,false,true,true,false,true,false,false,false,false,false,false,false,Rare and used in alloys.
+Iodine,I,53,p,5,17,false,true,true,false,true,false,false,true,false,true,false,false,Used in medicine.
+Xenon,Xe,54,p,5,18,false,false,true,false,true,false,false,false,true,false,false,false,Used in lights.
+Caesium,Cs,55,s,6,1,true,true,true,false,true,false,false,false,false,false,true,false,Most electropositive element.
+Barium,Ba,56,s,6,2,true,true,true,false,true,false,false,false,false,false,false,false,Used in medical imaging.
+Lanthanum,La,57,f,6,3,true,true,true,false,true,false,false,false,false,false,false,false,Used in catalysts.
+Cerium,Ce,58,f,6,3,true,true,true,false,true,true,false,false,false,false,false,false,Most abundant lanthanide.
+Praseodymium,Pr,59,f,6,3,true,true,true,false,true,true,false,false,false,false,false,false,Used in permanent magnets.
+Neodymium,Nd,60,f,6,3,true,true,true,false,true,true,false,false,false,false,false,false,Key element in strong magnets.
+Promethium,Pm,61,f,6,3,true,true,false,true,true,false,false,false,false,false,false,false,Radioactive lanthanide.
+Samarium,Sm,62,f,6,3,true,true,true,false,true,true,false,false,false,false,false,false,Used in samarium-cobalt magnets.
+Europium,Eu,63,f,6,3,true,true,true,false,true,true,false,false,false,false,false,false,Used in phosphors.
+Gadolinium,Gd,64,f,6,3,true,true,true,false,true,true,false,false,false,false,false,false,Used in MRI contrast agents.
+Terbium,Tb,65,f,6,3,true,true,true,false,true,true,false,false,false,false,false,false,Used in specialized magnets.
+Dysprosium,Dy,66,f,6,3,true,true,true,false,true,true,false,false,false,false,false,false,Used in permanent magnets.
+Holmium,Ho,67,f,6,3,true,true,true,false,true,true,false,false,false,false,false,false,Used in magnetic applications.
+Erbium,Er,68,f,6,3,true,true,true,false,true,false,false,false,false,false,false,false,Used in fiber optics.
+Thulium,Tm,69,f,6,3,true,true,true,false,true,false,false,false,false,false,false,false,Rare lanthanide.
+Ytterbium,Yb,70,f,6,3,true,true,true,false,true,false,false,false,false,false,false,false,Used in laser applications.
+Lutetium,Lu,71,f,6,3,true,true,true,false,true,false,false,false,false,false,false,false,Heaviest lanthanide.
+Hafnium,Hf,72,d,6,4,true,true,true,false,true,false,false,false,false,false,false,false,Used in nuclear control rods.
+Tantalum,Ta,73,d,6,5,true,true,true,false,true,false,true,false,false,false,false,false,Used in capacitors.
+Tungsten,W,74,d,6,6,true,true,true,false,true,false,false,false,false,false,false,false,Has the highest melting point.
+Rhenium,Re,75,d,6,7,true,true,true,false,true,false,false,false,false,false,false,false,Rare and expensive.
+Osmium,Os,76,d,6,8,true,true,true,false,true,false,false,false,false,false,false,false,Densest naturally occurring element.
+Iridium,Ir,77,d,6,9,true,true,true,false,true,false,false,false,false,false,false,false,Used in spark plugs.
+Platinum,Pt,78,d,6,10,true,true,true,false,true,false,true,false,false,false,false,false,Precious metal.
+Gold,Au,79,d,6,11,true,true,true,false,true,false,true,false,false,false,false,false,Valued for jewelry.
+Mercury,Hg,80,d,6,12,true,false,true,false,true,false,false,false,false,false,false,false,Only metal liquid at room temperature.
+Thallium,Tl,81,p,6,13,true,true,true,false,true,false,false,false,false,false,false,false,Toxic heavy metal.
+Lead,Pb,82,p,6,14,true,true,true,false,true,false,false,false,false,false,false,false,Used in batteries.
+Bismuth,Bi,83,p,6,15,true,true,true,false,true,false,false,false,false,false,false,false,Used in cosmetics.
+Polonium,Po,84,p,6,16,false,true,false,true,false,false,false,false,false,false,false,false,Highly radioactive.
+Astatine,At,85,p,6,17,false,true,false,true,false,false,false,false,false,true,false,false,Very rare halogen.
+Radon,Rn,86,p,6,18,false,false,false,true,false,false,false,false,true,false,false,false,Radioactive noble gas.
+Francium,Fr,87,s,7,1,true,true,false,true,false,false,false,false,false,false,true,false,Very rare and radioactive.
+Radium,Ra,88,s,7,2,true,true,false,true,false,false,false,false,false,false,false,false,Radioactive and luminescent.
+Actinium,Ac,89,f,7,3,true,true,false,true,false,false,false,false,false,false,false,false,Radioactive metal.
+Thorium,Th,90,f,7,3,true,true,true,true,false,false,false,false,false,false,false,false,Used in nuclear fuel.
+Protactinium,Pa,91,f,7,3,true,true,true,true,false,false,false,false,false,false,false,false,Rare actinide.
+Uranium,U,92,f,7,3,true,true,true,true,false,false,false,false,false,false,false,false,Used in nuclear fuel.
+Neptunium,Np,93,f,7,3,true,true,false,true,false,false,false,false,false,false,false,false,First transuranium element.
+Plutonium,Pu,94,f,7,3,true,true,false,true,false,true,false,false,false,false,false,false,Used in nuclear weapons.
+Americium,Am,95,f,7,3,true,true,false,true,false,false,false,false,false,false,false,false,Used in smoke detectors.
+Curium,Cm,96,f,7,3,true,true,false,true,false,true,false,false,false,false,false,false,Named after Marie Curie.
+Berkelium,Bk,97,f,7,3,true,true,false,true,false,false,false,false,false,false,false,false,Named after Berkeley.
+Californium,Cf,98,f,7,3,true,true,false,true,false,false,false,false,false,false,false,false,Used in neutron sources.
+Einsteinium,Es,99,f,7,3,true,true,false,true,false,false,false,false,false,false,false,false,Named after Einstein.
+Fermium,Fm,100,f,7,3,true,true,false,true,false,false,false,false,false,false,false,false,Named after Fermi.
+Mendelevium,Md,101,f,7,3,true,true,false,true,false,false,false,false,false,false,false,false,Named after Mendeleev.
+Nobelium,No,102,f,7,3,true,true,false,true,false,false,false,false,false,false,false,false,Named after Nobel.
+Lawrencium,Lr,103,f,7,3,true,true,false,true,false,false,false,false,false,false,false,false,Named after Lawrence.
+Rutherfordium,Rf,104,d,7,4,true,true,false,true,false,false,false,false,false,false,false,false,Named after Rutherford.
+Dubnium,Db,105,d,7,5,true,true,false,true,false,false,false,false,false,false,false,false,Named after Dubna.
+Seaborgium,Sg,106,d,7,6,true,true,false,true,false,false,false,false,false,false,false,false,Named after Seaborg.
+Bohrium,Bh,107,d,7,7,true,true,false,true,false,false,false,false,false,false,false,false,Named after Bohr.
+Hassium,Hs,108,d,7,8,true,true,false,true,false,false,false,false,false,false,false,false,Named after Hesse.
+Meitnerium,Mt,109,d,7,9,true,true,false,true,false,false,false,false,false,false,false,false,Named after Meitner.
+Darmstadtium,Ds,110,d,7,10,true,true,false,true,false,false,false,false,false,false,false,false,Named after Darmstadt.
+Roentgenium,Rg,111,d,7,11,true,true,false,true,false,false,false,false,false,false,false,false,Named after Roentgen.
+Copernicium,Cn,112,d,7,12,true,true,false,true,false,false,false,false,false,false,false,false,Named after Copernicus.
+Nihonium,Nh,113,p,7,13,true,true,false,true,false,false,false,false,false,false,false,false,Named after Japan.
+Flerovium,Fl,114,p,7,14,true,true,false,true,false,false,false,false,false,false,false,false,Named after Flerov.
+Moscovium,Mc,115,p,7,15,true,true,false,true,false,false,false,false,false,false,false,false,Named after Moscow.
+Livermorium,Lv,116,p,7,16,true,true,false,true,false,false,false,false,false,false,false,false,Named after Livermore.
+Tennessine,Ts,117,p,7,17,true,true,false,true,false,false,false,false,false,true,false,false,Named after Tennessee.
+Oganesson,Og,118,p,7,18,true,true,false,true,false,false,false,false,true,false,false,false,Named after Oganessian.
